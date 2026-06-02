@@ -1,0 +1,33 @@
+.first {
+    background: blue;
+    color: black;
+} 
+
+.second {
+    background:pink;
+    color: black;
+} 
+
+.third {
+    background: red;
+    color: black;
+}
+
+.first, .second, .third, div{
+     width: 33%;
+     display:inline-block;
+    }
+.city {
+      background-color: tomato;
+  color: white;
+  border: 2px solid black;
+  margin: 20px;
+  padding: 20px;
+}
+
+#myHeader {
+  background-color: lightblue;
+  color: black;
+  padding: 40px;
+  text-align: center;
+}
