@@ -1,33 +1,41 @@
-.first {
-    background: blue;
-    color: black;
-} 
 
-.second {
-    background:pink;
-    color: black;
-} 
-
-.third {
-    background: red;
-    color: black;
+* {
+  box-sizing: border-box;
 }
 
-.first, .second, .third, div{
-     width: 33%;
-     display:inline-block;
-    }
-.city {
-      background-color: tomato;
-  color: white;
-  border: 2px solid black;
-  margin: 20px;
-  padding: 20px;
-}
-
-#myHeader {
-  background-color: lightblue;
-  color: black;
-  padding: 40px;
+.menu {
+  float: left;
+  width: 20%;
   text-align: center;
+}
+
+.menu a {
+  background-color: #e5e5e5;
+  padding: 8px;
+  margin-top: 7px;
+  display: block;
+  width: 100%;
+  color: black;
+}
+
+.main {
+  float: left;
+  width: 60%;
+  padding: 0 20px;
+}
+
+.right {
+  background-color: #e5e5e5;
+  float: left;
+  width: 20%;
+  padding: 15px;
+  margin-top: 7px;
+  text-align: center;
+}
+
+@media only screen and (max-width: 620px) {
+  /* For mobile phones: */
+  .menu, .main, .right {
+    width: 100%;
+  }
 }
